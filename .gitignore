@@ -1,0 +1,30 @@
+# Personal backup exports / data dumps 
+listening-stats-backup.json
+listening-stats-*.json
+*-backup.json
+*-export.json
+*.sqlite
+*.db
+
+# Local configuration (copy backup_config.example.json instead)
+backup_config.json
+
+# Backup output directory
+backups/
+
+*.log
+logs/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+
+# Windows shortcuts
+*.lnk
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
